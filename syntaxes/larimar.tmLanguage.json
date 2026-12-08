@@ -496,23 +496,38 @@
           }
         },
         {
-          "comment": "native interface / struct / type NAME (Appendix D)",
-          "match": "\\b(native)\\s+(interface|struct|type)\\s+([\\p{L}_][\\p{L}\\p{N}_]*)",
+          "comment": "[optional] native interface / struct / type NAME (Appendix D)",
+          "match": "\\b(?:(optional)\\s+)?(native)\\s+(interface|struct|type)\\s+([\\p{L}_][\\p{L}\\p{N}_]*)",
           "captures": {
             "1": {
               "name": "storage.modifier.larimar"
             },
             "2": {
-              "name": "keyword.declaration.larimar"
+              "name": "storage.modifier.larimar"
             },
             "3": {
+              "name": "keyword.declaration.larimar"
+            },
+            "4": {
               "name": "entity.name.type.larimar"
             }
           }
         },
         {
+          "comment": "from \"library\" / from file \"path\": where the C of a native interface comes from",
+          "match": "\\b(from)(?:\\s+(file))?(?=\\s*\")",
+          "captures": {
+            "1": {
+              "name": "keyword.other.larimar"
+            },
+            "2": {
+              "name": "keyword.other.larimar"
+            }
+          }
+        },
+        {
           "comment": "type NAME inside a native interface",
-          "match": "^\\s*(type)\\s+([\\p{L}_][\\p{L}\\p{N}_]*)(?=\\s*(?:=|;|released\\b))",
+          "match": "^\\s*(type)\\s+([\\p{L}_][\\p{L}\\p{N}_]*)(?=\\s*(?:=|;|\\{|released\\b))",
           "captures": {
             "1": {
               "name": "keyword.declaration.larimar"
@@ -618,13 +633,13 @@
           "match": "\\b(print|println|panic|release|stringOf|stringOfRange)(?=\\s*\\()"
         },
         {
-          "comment": "methods the compiler knows on lists, Any and objects",
+          "comment": "methods the compiler knows on lists, tables and objects",
           "name": "support.function.builtin.method.larimar",
-          "match": "(?<=\\.)(push|pop|clear|map|filter|join|sort|clone|contains|containsKey|remove|removeAt|removeIf|wait|notifyAll|start)(?=\\s*\\()"
+          "match": "(?<=\\.)(push|pop|clear|map|filter|join|sort|clone|contains|containsKey|remove|removeAt|removeIf|swapRemove|swap|start)(?=\\s*\\()"
         },
         {
           "name": "support.variable.property.larimar",
-          "match": "(?<=\\.)(length|capacity|peak|fields)\\b(?!\\s*\\()"
+          "match": "(?<=\\.)(length|capacity|peak|fields|last|loaded)\\b(?!\\s*\\()"
         }
       ]
     },
@@ -632,11 +647,11 @@
       "patterns": [
         {
           "name": "storage.type.primitive.larimar",
-          "match": "\\b(int8|int16|int32|int64|byte|uint8|uint16|uint32|uint64|float32|float64|bool|void|String|Any)\\b"
+          "match": "\\b(int8|int16|int32|int64|byte|uint8|uint16|uint32|uint64|float32|float64|bool|void|String|Table|Object|Any)\\b"
         },
         {
           "name": "support.class.std.larimar",
-          "match": "\\b(Thread|Runnable|StringBuilder)\\b"
+          "match": "\\b(Thread|Task|StringBuilder)\\b"
         },
         {
           "comment": "T[*] (a list that grows, or a memory), T[] (a view), T[N]",

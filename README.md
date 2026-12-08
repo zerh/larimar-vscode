@@ -3,7 +3,7 @@
   
 
   <p>
-    <img src="https://img.shields.io/badge/version-0.9.0-3fc9c4?style=flat-square" alt="Version">
+    <img src="https://img.shields.io/badge/version-0.9.1-3fc9c4?style=flat-square" alt="Version">
     <img src="https://img.shields.io/badge/licencia-MIT-828e9c?style=flat-square" alt="MIT">
   </p>
 </div>
