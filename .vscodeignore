@@ -7,3 +7,5 @@ tsconfig.json
 package-lock.json
 *.vsix
 img/*.gif
+img/icon.svg
+img/larimar2.png
