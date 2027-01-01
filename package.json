@@ -1,8 +1,8 @@
 {
   "name": "larimar",
   "displayName": "Larimar",
-  "description": "Larimar language support: syntax, live errors, hover, go to definition, references, symbols, completion, signature help (larimar lsp), debugging (lldb or gdb) and the tests in the Testing view.",
-  "version": "0.9.2",
+  "description": "Larimar language support: errors as you type, completion, hover, go to definition, debugger, tests and the generated C.",
+  "version": "0.9.3",
   "publisher": "larimar",
   "icon": "./img/icon.png",
   "license": "MIT",
@@ -10,6 +10,21 @@
     "type": "git",
     "url": "https://github.com/zerh/larimar-vscode.git"
   },
+  "homepage": "https://zerh.github.io/larimar/",
+  "bugs": {
+    "url": "https://github.com/zerh/larimar-vscode/issues"
+  },
+  "galleryBanner": {
+    "color": "#0b7a91",
+    "theme": "dark"
+  },
+  "keywords": [
+    "larimar",
+    "lar",
+    "compiler",
+    "c99",
+    "debugger"
+  ],
   "engines": {
     "vscode": "^1.82.0"
   },
