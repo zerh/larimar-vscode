@@ -2,8 +2,8 @@
   "name": "larimar",
   "displayName": "Larimar",
   "description": "Larimar language support: errors as you type, completion, hover, go to definition, debugger, tests and the generated C.",
-  "version": "0.9.3",
-  "publisher": "larimar",
+  "version": "0.9.4",
+  "publisher": "zerh",
   "icon": "./img/icon.png",
   "license": "MIT",
   "repository": {
